@@ -1,5 +1,7 @@
 # Turkish Factual QA Confidence Calibration — Thesis Research Materials
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24761756.svg)](https://doi.org/10.5281/zenodo.24761756)
+
 Research materials for post-hoc confidence calibration in Turkish factual question answering (QA), including a **7,584-question source-verified Turkish QA dataset**, evaluation splits, and Jupyter notebooks.
 
 **Author:** Hilal Özkan  

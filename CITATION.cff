@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset or its accompanying research materials, please cite this repository."
 type: dataset
+doi: 10.5281/zenodo.24761756
 version: "1.0.0"
 date-released: "2026-12-02"
 title: "Turkish Factual QA Confidence Calibration — Thesis Research Materials"
