@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or its accompanying research materials, please cite this repository."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-02"
+title: "Turkish Factual QA Confidence Calibration — Thesis Research Materials"
+authors:
+  - family-names: "Özkan"
+    given-names: "Hilal"
+repository-code: "https://github.com/hilalozkan22/turkish-factual-qa-confidence-calibration-thesis"
+abstract: >-
+  Thesis research materials for post-hoc confidence calibration in Turkish
+  factual question answering, including a source-reviewed 7,584-record QA
+  dataset, development-monitoring split manifests, and research notebooks.
+keywords:
+  - Turkish question answering
+  - confidence calibration
+  - factual question answering
+  - dataset
+  - large language models
